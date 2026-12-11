@@ -145,3 +145,6 @@ When Littlefinger returned his military medal, Cheng came forward—still smilin
 - Sat beside his mother while she confessed to the King and the marks. Asked whether the King is Cheng's father, she said: *"No, no. Not yet. We will make a family soon, though"*
 - Had **Da Baishan's guandao at his throat** as leverage. Mido answered with a warning instead of a bargain
 - Left bouncing, holding **three fingers** up from the doorway. The party reads it as the count: three souls left, 98 to 100
+
+### Session Twenty-One (2026-12-10)
+- *Did not appear.* On the grey beach of Carcosa the party met [a boy](the-boy-on-the-shore.md) of ten to fifteen who **reminded all of them of Cheng**: dark hair, kind eyes, unable to smile. Asked whether he was Chang, the boy said, *"Don't know Chang. Who's changing?"* He doesn't remember his own name. He is waiting for a girl who could draw and sing and promised to come back for him

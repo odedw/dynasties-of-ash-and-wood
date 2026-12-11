@@ -264,3 +264,11 @@ Boone, Ginkgo, and Donkey are all veterans of the same war—though Boone fought
 - His reflection in Kurosawa's mirror wears **a pale mask**. The party counts him as one of the last three marked
 - **Forged the fifth ley-line device with Yong** in a montage of oiled muscles (*"a three-foot-five Arnold Schwarzenegger"*)
 - Got a **ghost touch rune** on his polearm from [Old Amber](../npcs/old-amber.md). It lit up while he was at the forge: *"The river weighs everything. Even judges."* He's the judge who has to sit in the King's court to unwrite the ledger
+
+### Session Twenty-One (2026-12-10)
+- **Did most of the damage at the bridge.** He hit for 11, 14, and 14, landed **reactive strikes** for 10 and 23 as the paper creatures went for Kurosawa, and opened round three with a **critical for 34** (*"freaky brutal"*), then 13 and 16. Understood the command Mido shouted at her creature
+- Crossed to [Carcosa](../locations/carcosa.md). The boy on the beach counted him **98** and called him **the judge**. The empty chair carved with the **scales of justice** is his
+- **Hem bows to him.** His first ruling as judge: a well that moved across a stitch line belongs to *"the person whose side it's on right now."* A gong sounded
+- Turned down [the Tailor's](../npcs/the-tailor.md) wedding fitting. *"I'm not getting married."* He worried the tailor might *"take my eyeballs or something"*
+- Ran the conversation with [Issa](../npcs/issa.md) and pushed the plan forward. *"Let's go be pirates"*
+- **[Queen Casilda's](../npcs/queen-casilda.md) decree** made seating him worth a guest-of-honor place at the wedding. Now wears Da Baishan's **clandestine cloak** with the hood up, and carries the **potion of water breathing**. Issa: *"Sitting is falling"*

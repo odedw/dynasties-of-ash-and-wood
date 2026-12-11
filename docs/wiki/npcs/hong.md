@@ -125,3 +125,7 @@ While the rest of the party met with [Mido](mido.md), Hong stayed behind with Bo
 - He is **number 97**. [Kurosawa's](magistrate-kurosawa.md) mirror shows no mask on his reflection
 - Carried by [Yong](yong.md) to Dew Drop Petals. Willow and [Meilin](meilin.md) remembered a good, hard-working kid and his love for [Kimmy](kimmy.md)
 - **The rescue plan is about him.** If one claimed soul comes back off the ledger before the hundredth day, [Mido's](mido.md) bargain fails. He's almost certainly in his chair at the table
+
+### Session Twenty-One (2026-12-10)
+- *Not found yet.* The party crossed to [Carcosa](../locations/carcosa.md) and Littlefinger inspected the long table: ninety-seven seated, masked figures in mustard-yellow robes. Nobody singled out Hong's small chair
+- **The way to free him**, per [Issa](issa.md): steal the ledger of faces from [Queen Casilda's](queen-casilda.md) palace tower, bring it back to the table, and have the judge strike his name

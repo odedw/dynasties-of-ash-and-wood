@@ -267,3 +267,8 @@ Donkey has become one of Da Baishan's sources of information in Willowshore. How
 - Asked who else might remember, which led to Mido. Then asked her outright what happened. Her answer: *"Donkey, you were there. I think I saw you up on the bridge"*
 - *"If those resources are scones, then they're scones."* And to Kurosawa, about the pulled device: *"Are you really going to keep bringing that up?"*
 - Got a forked river-reed **wand of widening** from [Old Amber](../npcs/old-amber.md)
+
+### Session Twenty-One (2026-12-10)
+- *David was out; Gary ran Donkey*
+- Still has **no Fireball** (*"He went against Boone's pleading"*). Considered Dizzying Colors, then cast **Ignition** three times. The first two missed. **The third killed the second paper creature**, which burned up into floating paper and embers
+- Crossed to Carcosa with the party. Gary pointed out his **water walking** spell might matter on the lake

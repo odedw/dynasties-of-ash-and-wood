@@ -105,3 +105,6 @@ In the waking world the effect was immediate and town-wide: the **memory curse l
     - **Littlefinger**: a **silver dagger** with a **rune of earthbinding**
     - **Donkey**: a forked river-reed **wand of widening**
 - *"I wish I could provide more. It's all I could do from here"*
+
+### Session Twenty-One (2026-12-10)
+- **The gifts in use.** Littlefinger threw the **earthbinding dagger** at a flying paper creature and narrowly missed. Its 10-foot throwing range kept him from pinning one to the bridge at the start of the fight. In Hem, Da Baishan lent the **clandestine cloak** to Boone so the judge could go about hooded and forgettable

@@ -52,6 +52,17 @@ Littlefinger, afterward: *"They didn't send him to kill us. They sent him to kil
 - **Are there more?** [Willow](radiant-willow.md), [Hong](hong.md), and [Kurosawa](magistrate-kurosawa.md) carry the same mark. Hong: *"It's coming for me"*
 - **Voss.** If the same kind of thing killed him, was he killed *because* he was marked as SAGE?
 - **The plum wine.** Did the jug at Boone's door have anything to do with how deeply he slept?
+- **Was it a herald?** See below
+
+---
+
+## The Heralds (Session Twenty-One)
+
+On the far shore, [Issa](issa.md) warned the party about the King's servants. She calls the King *the landlord* to avoid saying his name:
+
+> *"He will hear everything eventually, and he will send his heralds to come get you... They're fearsome memory stealers and killers for the landlord himself. They're spirits with a pale mask and tattered robes. They can find you anywhere once they set their sights on you. They have a hunger for memories and emotions."*
+
+Boone recognized the description: it matched the thing that came for him at the Silver Mist. If the soul eater was a herald, then **the King sent it** for the judge, and there are more of them.
 
 ---
 
@@ -63,3 +74,6 @@ Littlefinger, afterward: *"They didn't send him to kill us. They sent him to kil
 ### Session Eighteen (2026-10-15)
 - Appeared over **Boone's** bed at the Silver Mist Inn before dawn and critically hit him in his sleep
 - Fought in the inn's hallway; identified as a spiritual assassin and *soul eater*; destroyed by Ginkgo's Vitality Lash and Da Baishan's thrown healing potion
+
+### Session Twenty-One (2026-12-10)
+- *(In retrospect.)* In [Hem](../locations/hem.md), Issa described **the landlord's heralds**: pale-masked, tattered-robed spirits that hunt for memories and emotions. Boone recognized the description as the soul eater

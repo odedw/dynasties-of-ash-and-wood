@@ -239,3 +239,10 @@ What she confessed at [Willow's](radiant-willow.md) breakfast table:
 - **Grappled by Boone** and pinned in her chair, laughing. Shrugged off Ginkgo's Command (Will 39). Warned Da Baishan off when he held his blade to Cheng's throat. *"The judge is strong. I will give him that"*
 - Walked out on her own terms: *"Take these last three days and enjoy your friendship... For it will be my King's arrival when the centennial hits"*
 - That afternoon, as Kurosawa began pulling the ley lines back, she **streaked down onto the bridge as a bolt of black**: ***"Leave the lines alone. You will not open this door."*** She summoned two giant creatures. Combat is next session
+
+### Session Twenty-One (2026-12-10)
+- **Directed the fight from the bridge railing.** Her two summoned creatures were winged, taloned, and smelled of musty cardboard and mold. They went for **Kurosawa** first, trying to grapple him off the lines. Partway through she **barked a command** at one of them in a language Boone understood, and it broke off Boone to claw Kurosawa
+- Both creatures **unravelled into strips of grey-yellow paper** when they died. The door opened anyway
+- Last seen on the bridge as **Ginkgo jumped backward through the portal with both middle fingers raised at her**
+- **Likely the next queen.** On the far shore, [Issa](issa.md) explained that [Queen Casilda](queen-casilda.md), *"first of the brides,"* wants her hundred-year reign to end and pass to **her replacement** once the table fills. Mido is the bride waiting for her wedding day
+- Ginkgo proposed writing **Mido's name** (or the King's) into the ledger in place of the claimed

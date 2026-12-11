@@ -50,6 +50,7 @@ nav:
     - 18. Marks for the King: sessions/2026-10-15.md
     - 19. The Count Comes Due: sessions/2026-11-12.md
     - 20. Young Love: sessions/2026-11-19.md
+    - 21. Bring Your Own Chair: sessions/2026-12-10.md
   - Wiki:
     - Player Characters:
       - Da Baishan: wiki/pcs/da-baishan.md
@@ -84,6 +85,10 @@ nav:
       - Old Amber: wiki/npcs/old-amber.md
       - Ren: wiki/npcs/ren.md
       - The Soul Eater: wiki/npcs/soul-eater.md
+      - The Boy on the Shore: wiki/npcs/the-boy-on-the-shore.md
+      - Issa: wiki/npcs/issa.md
+      - The Tailor: wiki/npcs/the-tailor.md
+      - Queen Casilda: wiki/npcs/queen-casilda.md
     - Factions:
       - Willowshore Ruling Family: wiki/factions/willowshore-ruling-family.md
       - Mizu Ki Hikari: wiki/factions/mizu-ki-hikari.md
@@ -101,6 +106,7 @@ nav:
       - Kirahata: wiki/locations/kirahata.md
       - The Land of Dreams: wiki/locations/land-of-dreams.md
       - Carcosa: wiki/locations/carcosa.md
+      - Hem: wiki/locations/hem.md
   - Player Guide: resources/Player Guide.md
 
 markdown_extensions:

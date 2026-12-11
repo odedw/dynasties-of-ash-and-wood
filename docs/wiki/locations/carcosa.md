@@ -11,8 +11,10 @@
 | **Type** | A city across *"a lake that lies beneath every lake"*; dream-adjacent; possibly another plane |
 | **Access** | Per [Cassian Voss](../npcs/cassian-voss.md): from a *shoreline* convergence like [Willowshore](willowshore.md), when all five veins open together, with *"only the hour, and an invitation"*. Per [Kurosawa](../npcs/magistrate-kurosawa.md) (Session Twenty): through **the door**, opened when the ley lines are pulled back to their first-night shape under the dragon alignment. **Anyone** can cross, marked or not. Dreams can't reach it |
 | **Seen by** | The marked, in dreams and visions: [Boone](../pcs/boone.md), [Radiant Willow](../npcs/radiant-willow.md), [Hong](../npcs/hong.md), [Kurosawa](../npcs/magistrate-kurosawa.md); [Ginkgo](../pcs/ginkgo.md), through Willow |
-| **Crossed by** | [Mido](../npcs/mido.md), as a girl, on the Night the River Sang, about a hundred years ago |
-| **Status of the name** | Confirmed in play (Session Twenty): the GM calls it Carcosa, *"the other shore"* |
+| **Crossed by** | [Mido](../npcs/mido.md), as a girl, on the Night the River Sang, about a hundred years ago. **The party and [Kurosawa](../npcs/magistrate-kurosawa.md)**, through the door under the bridge (Session Twenty-One) |
+| **Status of the name** | Confirmed in play (Session Twenty): the GM calls it Carcosa, *"the other shore."* It names both the whole realm (*"like the Upside Down"*) and its **capital city** across the lake (Session Twenty-One) |
+| **Ruler** | [Queen Casilda](../npcs/queen-casilda.md), *"first of the brides, keeper of the table,"* on behalf of the King |
+| **Near-shore town** | [Hem](hem.md) |
 
 ---
 
@@ -64,12 +66,48 @@ What the party now knows (from [Mido](../npcs/mido.md) and [Kurosawa](../npcs/ma
 
 ---
 
+## The Near Shore (Session Twenty-One)
+
+The party crossed in person. The door was the stilled pool under the Willowshore bridge, held open by Kurosawa.
+
+### The Beach
+
+- **The lake** is dark and unnaturally still. It feels like water but doesn't ripple, and it's **cold without being wet**
+- **The grey sand** takes a footprint and **fills it back in at once**. Nobody leaves tracks
+- **Two suns**, orange and yellow, low on the horizon. **The city** stands on the far coast, too far to swim
+- A **fog wall** a few hundred yards to the south and west that the eye can't get into. The beach runs on to the east, toward [Hem](hem.md)
+- **The long table** is a short walk from where the door opened. [A boy](../npcs/the-boy-on-the-shore.md) who still has his whole face waits nearby, counting
+
+### The Table, Up Close
+
+- **A hundred plain wooden chairs**: ninety-seven filled and **three empty**. The seated figures are real, motionless, in **mustard-yellow hooded robes** and **white masks**. There's no ledger, food, or ornament on the table
+- **Each chair has a carved emblem.** The three empty ones show a **painter's palette and easel with flowers** (the artist, [Willow](../npcs/radiant-willow.md)), a **crown** (the ruler, Kurosawa), and the **scales of justice** (the judge, [Boone](../pcs/boone.md))
+- **The five role emblems appear at both ends** of the table, and the empty chairs belong to one of those sets. The middle chairs are plainer
+
+### The Rules
+
+- **Sitting is falling.** Sit in a chair that isn't yours and you **lose your face**. [Issa](../npcs/issa.md) carries her own chair and sits only in that
+- **Names and faces go to the other shore.** Those who stay too long forget their names. Hem's townsfolk are missing features
+- **Don't say the King's name.** *"It'll bring eyes."* Issa calls him **the landlord**. His **heralds**, memory-eating spirits in pale masks and tattered robes, hunt for him. They match the [soul eater](../npcs/soul-eater.md)
+- **Time runs tenfold**: *"one year there is ten years here."* Two days to the centennial at home is about a month here
+- **Boats move by speech.** There's no wind or current. You say your destination and the boat goes
+
+### The City and the Ledger
+
+- The **city of Carcosa** is the capital, across the lake. [Queen Casilda](../npcs/queen-casilda.md) rules there and wants her hundred-year reign to end. Her replacement takes over when the table fills
+- The **ledger of faces** is kept in one of the **palace towers**. The judge can change it, but only after it's brought back across the lake **to the table**
+- The wedding party's boat leaves from Hem on the last day. The queen has decreed that *"the ferry will not carry them. The lake will not carry them"*
+
+---
+
 ## Open Questions
 
 - **What are the chairs for?** *"Five must fall before the world is born anew."* Is sitting the same as falling? (Session Twenty: sitting seems to be how the claimed are kept)
 - **The hour and the invitation.** The marks may be the invitation, though Kurosawa says anyone can cross once the door is open. The hour is the centennial alignment
 - **"A mouth."** Cheng's correction. What does it eat?
 - **What does the Land of Dreams have to do with it?** The party has already reached one dream realm through [deep sleep](land-of-dreams.md). This one seems to reach out to dreamers by itself
+- **The judge "sits" in the King's court.** The prophecy has the judge unwriting names while seated, but sitting is falling. How does Boone use the ledger without taking his chair?
+- **Whose towns make up Hem?** And is its unfinished paper-lantern quarter meant for Willowshore?
 
 !!! note "Out-of-game aside"
     In Robert W. Chambers' *The King in Yellow*, Carcosa is a city of twin suns and black stars on the shore of Lake Hali, ruled by the King in Yellow (in Pathfinder, linked to **Hastur**). The chapter that brought the dream was titled *Marks for the King*.
@@ -91,3 +129,8 @@ What the party now knows (from [Mido](../npcs/mido.md) and [Kurosawa](../npcs/ma
 - **The long table** seen in Willow's vision by Boone and Ginkgo. Hong was pulled to his chair and died that night
 - **Named and explained**: Mido crossed here as a girl and met the King. Kurosawa will open the door so the party can cross, bring back at least one claimed soul, and stop the shores from merging
 - [Old Amber](../npcs/old-amber.md) has no reach here, but gave the party gifts for the crossing
+
+### Session Twenty-One (2026-12-10)
+- **The party crossed** with Kurosawa through the door under the bridge. They walked the grey beach and inspected the table: three empty chairs, carved for the artist, the ruler, and the judge
+- Met [the boy on the shore](../npcs/the-boy-on-the-shore.md) and walked east to [Hem](hem.md), where [Issa](../npcs/issa.md) explained the rules, the queen, and the ledger
+- [Queen Casilda's](../npcs/queen-casilda.md) decree put a price on seating the judge or the ruler

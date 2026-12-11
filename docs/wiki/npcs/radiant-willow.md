@@ -192,3 +192,7 @@ She recruited Ginkgo as her accomplice, planning to arrange "accidental" meeting
 - Took in Hong's body, consoled [Yong](yong.md), and hosted the whole party overnight, plus Kurosawa the next day. Made a humming breakfast of fruit, dates, nuts, and herbal tea
 - [Mido](mido.md), at her table, spoke of the *"true love"* between her and Ginkgo, a love that can wait a hundred years across a shore
 - Her reflection in Kurosawa's mirror wears a **pale mask**. The party counts her among the last three marked
+
+### Session Twenty-One (2026-12-10)
+- *Stayed in Willowshore.* At the table on Carcosa's grey shore, one of the three empty chairs is carved with **a painter's palette and an easel, with flowers along the arms**: the artist's chair, the one she called *"made very carefully"*
+- [The boy on the shore](the-boy-on-the-shore.md) counted an empty space beside the party as **99**, as if someone stood there. He is also waiting for a friend who *"can draw and she can sing so well."* Littlefinger asked whether she smelled earthy, like a leshy. The boy didn't think so

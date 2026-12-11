@@ -175,3 +175,8 @@ Mido's own admission to the party: *"We have achieved some of our wealth by more
 - **The matriarch is the threat.** Mido confessed that she crossed to [Carcosa](../locations/carcosa.md) as a girl, met the King, and placed the marks as a *"wedding gift."* She expects him at the centennial and promises *"we will make a family soon."* The *"elder who lies by subtraction"* was hiding her own road
 - [Cheng](../npcs/the-smiling-one.md) came with her and signaled **three** with his fingers
 - By afternoon Mido was openly opposing the party, landing on the bridge to stop Kurosawa's working with two summoned creatures. How much the rest of the family knows is unknown
+
+### Session Twenty-One (2026-12-10)
+- Mido's paper creatures were destroyed and the door opened anyway. The party crossed to Carcosa
+- On the far shore, [Issa](../npcs/issa.md) described [Queen Casilda](../npcs/queen-casilda.md), *"first of the brides,"* who will hand her throne to a replacement when the table fills. The party reads that replacement as Mido
+- A boy waiting on the beach looks strikingly like [Cheng](../npcs/the-smiling-one.md)

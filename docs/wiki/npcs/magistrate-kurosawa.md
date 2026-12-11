@@ -12,7 +12,7 @@
 | **Title** | Magistrate |
 | **Ancestry** | Oni |
 | **Affiliation** | None. **Stripped of his seat in the [Council of the Magi](../factions/council-of-the-magi.md)** by the Mirror Tribunal (Session Seventeen); *"he acts for no one"* |
-| **Location** | Hiding at Dew Drop Petals; working the ley lines from the riverbank (Session Twenty) |
+| **Location** | [Hem](../locations/hem.md), on the near shore of [Carcosa](../locations/carcosa.md). Crossed with the party (Session Twenty-One) |
 | **Status** | Disgraced, ordered to return *"for correction."* **Marked** by the mustard moth at the fifth bell. **Father of [Atsura](atsura.md).** Now allied with the party to open the door to [Carcosa](../locations/carcosa.md) |
 
 ---
@@ -329,3 +329,11 @@ The party also debated whether the note itself can be trusted — a private rese
 - **What he told the party**: everyone can cross, as Mido did a century ago. The chart's margin notes are **Mido's handwriting**, not his, and the warning not to cross early is hers. Her bargain needs **a hundred souls by midnight of the hundredth day**. Bring even one back off the ledger and it fails. Without that, Carcosa merges with this world and *"there won't be a Willowshore"*
 - Stayed out of sight at the salon, since he doesn't think the town would welcome him
 - **At the riverbank**: *"Well, I'm not sure if I should say friends —"* (Da Baishan: *"No, you should."*) *"— fellow heroes. I should call myself a hero. In this moment, we are ready to open the door."* He began pulling the invisible lines, chanting, the river and earth groaning, until **Mido** landed on the bridge and ordered him to stop
+
+### Session Twenty-One (2026-12-10)
+- **Held the door open by hand.** Leaning back in a tug-of-war against five invisible lines with a short rod in one hand, he dragged them into place faster than Yong's device could. Both of Mido's creatures tried to grapple him off. He threw one off one-handed and kicked the other away behind a forearm guard. He took **27 damage** in claws, including deep gouges across his arm, shoulder, and abdomen, and **never let go**
+- The pool under the bridge went still as glass and showed the far shore: *"The door's open. We won't be able to hold it much longer. Go."* Then: *"Are you gonna go now?"*
+- **Crossed with the party.** On the beach the boy counted him as **97** and called him **the ruler**. The empty chair at the table carved with a **crown** is his
+- In Hem the townsfolk **bowed to him** alongside Boone. He turned down [the Tailor's](the-tailor.md) fitting for the wedding: *"I am not as eager to be measured by this faceless tailor. I'm not exactly sure what type of suit he'll be putting me in"*
+- [Queen Casilda](queen-casilda.md) wants him seated as much as she wants Boone. Her decree promises a guest-of-honor place at the wedding to whoever seats *"the judge or the ruler"*
+- **Disguised** in a big coat from [Issa's](issa.md) store, with his nodachi wrapped to carry like a cane, hunched to look smaller

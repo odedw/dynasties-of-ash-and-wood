@@ -279,3 +279,10 @@ At a tavern, Baishan crossed paths with Donkey, an ancient elf who spoke a truth
 - Worked out that Cheng's tally is now **97** and what happens at 100
 - Got nudged by Atsura (*"someone of the Order might have picked up on this"*). *"I've certainly picked up a few things"*
 - Got a silent reed **clandestine cloak** from [Old Amber](../npcs/old-amber.md): *"Be the fog. The fog sees everything, and nothing sees the fog"*
+
+### Session Twenty-One (2026-12-10)
+- Cast **Shield** and blocked 5 of an 18-point bite after a mid-fight rules check. Missed with the guandao three times and Divine Lance once, which he blamed on Littlefinger's bolt passing his face. The table blamed a smoldering look from Atsura
+- On the far shore he asked the boy **"Are you Chang?"** The boy told him, *"You have no title."* (*"Don't. I know."*) *"I think it's time for a little piracy, boys"*
+- Did the **tenfold-time math**: two days to the centennial at home is about a month here. *"We got all the time in the world, guys"*
+- **Lent Boone his clandestine cloak** to keep the judge hidden: *"I want to keep you alive."* Took a plain cloak for himself. Argued for the bigger boat in case something lives in the water. *"They don't bring you to the chair. They bring the chair to you"*
+- Took one of [Issa's](../npcs/issa.md) **greater healing potions**

@@ -165,3 +165,7 @@ Whatever "psychic connection" Boone attempted through the doorway (Performance â
 - Not a geomancer: *"I would think someone of the Order might have picked up on this, but I'm closer to an investigator, like Da Baishan here"*
 - Went out alone at night and **came back the next morning with Kurosawa**, not looking proud or happy about it: *"I have brought him, and he is willing to help"*
 - Was at the riverbank when he began moving the lines and Mido landed on the bridge
+
+### Session Twenty-One (2026-12-10)
+- **Fought beside her father at the bridge.** She missed twice in the first round and dodged a swipe and a claw from Mido's paper creatures. Then her wakizashi landed for **13**
+- **Not mentioned on the far shore.** The party and Kurosawa went through the door. Whether she followed or stayed on the Willowshore side with Mido is unclear

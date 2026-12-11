@@ -278,3 +278,9 @@ Littlefinger has ties to Willowshore's de facto rulers—the family that refuses
 - Did the count: *"That's Willow, that's Boone, and that's Kurosawa. 98, 99, and 100."* Asked whether they need to take the judge across. On the King: *"Sounds like you get a trip to Memphis"*
 - Got a **silver dagger with a rune of earthbinding** from [Old Amber](../npcs/old-amber.md). Plans to combine it with **Quick Draw** for thrown strikes. After the session he admitted he'd lined up a slide-in Quick Draw rapier finish on the last devil, until Boone killed it first
 - On Mido: related *"loosely... not tightly coupled."* Possibly adopted
+
+### Session Twenty-One (2026-12-10)
+- Opened with a **sneak-attack poisoned bolt**, using Stealth for initiative to catch the creatures off guard. Quick Drew and threw the **earthbinding dagger** and just missed. Then he got the finish he'd planned last session: **Quick Draw rapier, an Olympic lunge, a critical down the creature's throat**, and it unravelled into paper
+- On the far shore, he snuck up to the table (Stealth 28, Perception 29) and read the empty chairs. The boy **put a hand over his mouth** before he could say the King's name. He asked whether the boy's friend smelled earthy, like a leshy, and skipped the boy back to the party
+- **Picked the Tailor's pocket** for buttons, a needle, and yellow thread, and tried to sell them to [Issa](../npcs/issa.md). Found her **three greater healing potions** (Perception 21) and kept one
+- Built **Molotov cocktails** for a getaway. He meant to throw one behind the chair-bearing crowd to make a wall of fire. He sampled the ingredients, and the throw went wide. A townsperson caught the door as he tried to close it
