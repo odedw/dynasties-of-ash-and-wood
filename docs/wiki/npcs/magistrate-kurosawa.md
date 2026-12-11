@@ -333,7 +333,7 @@ The party also debated whether the note itself can be trusted — a private rese
 ### Session Twenty-One (2026-12-10)
 - **Held the door open by hand.** Leaning back in a tug-of-war against five invisible lines with a short rod in one hand, he dragged them into place faster than Yong's device could. Both of Mido's creatures tried to grapple him off. He threw one off one-handed and kicked the other away behind a forearm guard. He took **27 damage** in claws, including deep gouges across his arm, shoulder, and abdomen, and **never let go**
 - The pool under the bridge went still as glass and showed the far shore: *"The door's open. We won't be able to hold it much longer. Go."* Then: *"Are you gonna go now?"*
-- **Crossed with the party.** On the beach the boy counted him as **97** and called him **the ruler**. The empty chair at the table carved with a **crown** is his
+- **Crossed with the party.** On the beach the boy counted him as **98** and called him **the ruler**. The empty chair at the table carved with a **crown** is his
 - In Hem the townsfolk **bowed to him** alongside Boone. He turned down [the Tailor's](the-tailor.md) fitting for the wedding: *"I am not as eager to be measured by this faceless tailor. I'm not exactly sure what type of suit he'll be putting me in"*
 - [Queen Casilda](queen-casilda.md) wants him seated as much as she wants Boone. Her decree promises a guest-of-honor place at the wedding to whoever seats *"the judge or the ruler"*
 - **Disguised** in a big coat from [Issa's](issa.md) store, with his nodachi wrapped to carry like a cane, hunched to look smaller

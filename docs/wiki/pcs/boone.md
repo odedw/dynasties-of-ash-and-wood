@@ -267,7 +267,7 @@ Boone, Ginkgo, and Donkey are all veterans of the same war—though Boone fought
 
 ### Session Twenty-One (2026-12-10)
 - **Did most of the damage at the bridge.** He hit for 11, 14, and 14, landed **reactive strikes** for 10 and 23 as the paper creatures went for Kurosawa, and opened round three with a **critical for 34** (*"freaky brutal"*), then 13 and 16. Understood the command Mido shouted at her creature
-- Crossed to [Carcosa](../locations/carcosa.md). The boy on the beach counted him **98** and called him **the judge**. The empty chair carved with the **scales of justice** is his
+- Crossed to [Carcosa](../locations/carcosa.md). The boy on the beach counted him **99** and called him **the judge**. The empty chair carved with the **scales of justice** is his
 - **Hem bows to him.** His first ruling as judge: a well that moved across a stitch line belongs to *"the person whose side it's on right now."* A gong sounded
 - Turned down [the Tailor's](../npcs/the-tailor.md) wedding fitting. *"I'm not getting married."* He worried the tailor might *"take my eyeballs or something"*
 - Ran the conversation with [Issa](../npcs/issa.md) and pushed the plan forward. *"Let's go be pirates"*

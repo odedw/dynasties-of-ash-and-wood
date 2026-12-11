@@ -25,7 +25,7 @@ A small boy in shorts, sandals, and a light cotton top. He has dark hair and **v
 
 ## What He Knows
 
-- **Counting.** When the party arrived he was counting to 97. He nodded at [Kurosawa](magistrate-kurosawa.md): *"97."* At [Boone](../pcs/boone.md): *"98."* Then, at an empty space beside them, as if someone stood there: *"99."* The table will have a hundred, and it's *"almost full"*
+- **Counting.** When the party arrived he was at 97. He nodded at [Kurosawa](magistrate-kurosawa.md): *"98."* At [Boone](../pcs/boone.md): *"99."* Then, at an empty space beside them, as if someone stood there: *"100."* That is [Willow's](radiant-willow.md) number, and she wasn't there. The table will have a hundred, and it's *"almost full"*
 - **Titles.** Boone is **the judge** and Kurosawa is **the ruler**. To Da Baishan: *"You have no title"*
 - **Don't sit.** *"Sitting is bad."* Those who have chairs lose their faces. He has no chair and still has his face
 - **[The queen](queen-casilda.md)** lives on the other shore and wants the judge in his seat so she can end her reign. *"You'll make an enemy of the queen"*
@@ -56,14 +56,13 @@ He doesn't remember her name. It isn't the queen, and he doesn't think she was a
 
 - **Who is he?** His resemblance to Cheng is the GM's own detail. A relative? Cheng's father? Someone Cheng was named for?
 - **Who is his friend?** A kind girl who drew, sang, and promised to come back. **[Mido](mido.md)** walked into the river as a girl a hundred years ago and came back out. **[Willow](radiant-willow.md)** is an artist
-- **Who is 99?** He counted an empty space
 
 ---
 
 ## Session History
 
 ### Session Twenty-One (2026-12-10)
-- Met the party on the grey beach and counted Kurosawa, Boone, and an empty space as 97, 98, and 99
+- Met the party on the grey beach and counted Kurosawa, Boone, and an empty space as 98, 99, and 100
 - Warned them not to sit, explained the queen's interest in the judge and the ruler, and sent them to Hem and Issa
 - Found Littlefinger at the table and stopped him from saying the King's name
 - Took Ginkgo's promise to bring him home, and went back to waiting by the shore

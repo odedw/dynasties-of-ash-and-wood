@@ -284,6 +284,6 @@ By the river one night, Ginkgo and Da Baishan witnessed a spirit kill a person. 
 ### Session Twenty-One (2026-12-10)
 - Took a **20-point claw** from a paper creature (*"A little fleshy of the Leshy"*). Stepped back into the trees and hit it with **Vitality Lash** for 17. His Divine Lance missed, so he **healed Da Baishan**
 - **Jumped backward into the portal, flipping both middle fingers at Mido** on the bridge. It's now the *Leshy Devil Bird* meme
-- On the far shore he asked the boy who 98 was and whether he had a chair. He suggested breaking one of the chairs at the table (*"I'm just interested in the woodwork"*). He **promised the boy: "When we go back, we will take you with us"**
+- On the far shore he asked the boy who he had counted in the empty space and whether he had a chair. He suggested breaking one of the chairs at the table (*"I'm just interested in the woodwork"*). He **promised the boy: "When we go back, we will take you with us"**
 - At [Issa's](../npcs/issa.md) store he proposed **writing Mido's name, or the King's, into the ledger** in place of the claimed. *"We'll find it out."* He cast Guidance on Littlefinger's fire-bomb throw
 - Took one of Issa's **greater healing potions**

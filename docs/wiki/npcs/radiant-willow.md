@@ -195,4 +195,4 @@ She recruited Ginkgo as her accomplice, planning to arrange "accidental" meeting
 
 ### Session Twenty-One (2026-12-10)
 - *Stayed in Willowshore.* At the table on Carcosa's grey shore, one of the three empty chairs is carved with **a painter's palette and an easel, with flowers along the arms**: the artist's chair, the one she called *"made very carefully"*
-- [The boy on the shore](the-boy-on-the-shore.md) counted an empty space beside the party as **99**, as if someone stood there. He is also waiting for a friend who *"can draw and she can sing so well."* Littlefinger asked whether she smelled earthy, like a leshy. The boy didn't think so
+- [The boy on the shore](the-boy-on-the-shore.md) counted an empty space beside the party as **100**, as if someone stood there. That is her number. He is also waiting for a friend who *"can draw and she can sing so well."* Littlefinger asked whether she smelled earthy, like a leshy. The boy didn't think so
